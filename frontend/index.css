@@ -2,7 +2,7 @@
     color:red;
 }*/
 body{
-    background-color: antiquewhite;
+    background-color: rgb(250, 247, 222);
 }
 #card {
     border-style: solid;
@@ -16,6 +16,7 @@ body{
     margin-right: auto;
     margin-top: auto;
     margin-bottom: auto;
+    background-color: white;
 }
 #card img{
     width:100%;
@@ -28,6 +29,21 @@ body{
     margin-bottom: 6px;
 }
 #card button:hover{
-    background-color:rgb(214, 178, 237);
+    background-color:rgb(238, 227, 245);
     cursor: pointer;
+}
+body{
+    margin:0px;
+}
+#navbar{
+    border-style: solid;
+    text-align: center;
+    padding:9px;
+    background-color: rgb(234, 207, 248);
+    margin-bottom: 50px;
+}
+#navbar a{
+    color: black;
+    text-decoration: none;
+    margin-right:30px;
 }
